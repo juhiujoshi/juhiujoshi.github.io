@@ -129,18 +129,18 @@
 /* Final compact desktop hero sizing */
 @media(min-width:801px){
   .logo .monogram{
-    width:34px !important;
-    height:34px !important;
-    min-width:34px !important;
-    min-height:34px !important;
-    flex:0 0 34px !important;
+    width:38px !important;
+    height:38px !important;
+    min-width:38px !important;
+    min-height:38px !important;
+    flex:0 0 38px !important;
     border-radius:10px !important;
   }
   .logo .monogram img{
-    width:34px !important;
-    height:34px !important;
-    max-width:34px !important;
-    max-height:34px !important;
+    width:38px !important;
+    height:38px !important;
+    max-width:38px !important;
+    max-height:38px !important;
   }
   .hero-side .visual{
     height:360px !important;
