@@ -69,3 +69,19 @@
   background:#fff !important;
   border-radius:14px !important;
 }
+
+/* Header portrait logo */
+.monogram{
+  overflow:hidden;
+  padding:0;
+  background:#fff;
+  border:1px solid var(--line);
+}
+.monogram img{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center 22%;
+}
+.hero-side .profile-card{display:none !important;}
