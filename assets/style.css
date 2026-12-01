@@ -14,3 +14,11 @@
 .profile-caption strong{display:block;font:700 14px Manrope,sans-serif;letter-spacing:-.01em}
 @media(max-width:800px){.profile-visual,.profile-photo{min-height:370px}.profile-visual{max-width:520px;margin:auto;width:100%}}
 @media(max-width:480px){.profile-visual,.profile-photo{min-height:345px}.profile-caption{left:14px;right:14px;bottom:14px}}
+
+.hero-side{display:grid;gap:16px;align-self:stretch}
+.hero-side .visual{min-height:330px}
+.profile-card{display:flex;align-items:center;gap:14px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px #193b4c14}
+.profile-card img{width:76px;height:76px;object-fit:cover;object-position:center top;border-radius:14px;flex:0 0 76px}
+.profile-card strong{display:block;font:800 15px Manrope,sans-serif;color:var(--deep);margin-bottom:4px}
+.profile-card span{display:block;font-size:12px;color:#617787;line-height:1.45}
+@media(max-width:800px){.hero-side{max-width:520px;margin:auto;width:100%}.hero-side .visual{min-height:360px}.profile-card{max-width:360px}}
