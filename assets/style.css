@@ -85,3 +85,43 @@
   object-position:center 22%;
 }
 .hero-side .profile-card{display:none !important;}
+
+/* Compact header portrait + hero visual sizing */
+.logo .monogram{
+  width:42px !important;
+  height:42px !important;
+  min-width:42px !important;
+  min-height:42px !important;
+  flex:0 0 42px !important;
+  border-radius:12px !important;
+  overflow:hidden !important;
+}
+.logo .monogram img{
+  width:100% !important;
+  height:100% !important;
+  max-width:42px !important;
+  max-height:42px !important;
+  object-fit:cover !important;
+  object-position:center 18% !important;
+  display:block !important;
+}
+.hero-side{
+  align-self:start !important;
+}
+.hero-side .visual{
+  min-height:0 !important;
+  height:420px !important;
+  max-height:420px !important;
+}
+@media(max-width:1100px){
+  .hero-side .visual{
+    height:390px !important;
+    max-height:390px !important;
+  }
+}
+@media(max-width:800px){
+  .hero-side .visual{
+    height:360px !important;
+    max-height:360px !important;
+  }
+}
