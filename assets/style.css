@@ -35,3 +35,18 @@
 .profile-card strong{display:block;font:800 15px Manrope,sans-serif;color:var(--deep);margin-bottom:4px}
 .profile-card span{display:block;font-size:12px;color:#617787;line-height:1.45}
 @media(max-width:800px){.hero-side{max-width:520px;margin:auto;width:100%}.hero-side .visual{min-height:360px}.profile-card{max-width:380px}}
+
+/* Ensure full portrait is visible in hero card */
+.hero-side .profile-card img{
+  width:120px !important;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  border-radius:14px;
+  flex:0 0 120px;
+  background:#fff;
+}
+@media(max-width:480px){
+  .hero-side .profile-card img{width:104px !important;flex-basis:104px}
+}
