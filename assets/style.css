@@ -26,3 +26,12 @@
 .profile-photo-card{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 18px 44px #193b4c18;display:flex;align-items:center;justify-content:center;padding:18px}
 .profile-photo-card img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;object-position:center}
 @media(max-width:800px){.profile-photo-card{padding:12px}.profile-photo-card img{max-height:460px}}
+
+/* Hero portrait + systems visual */
+.hero-side{display:grid;gap:16px;align-self:stretch}
+.hero-side .visual{min-height:330px}
+.profile-card{display:flex;align-items:center;gap:14px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px #193b4c14}
+.profile-card img{width:84px;height:84px;object-fit:contain;object-position:center;border-radius:14px;flex:0 0 84px;background:#fff}
+.profile-card strong{display:block;font:800 15px Manrope,sans-serif;color:var(--deep);margin-bottom:4px}
+.profile-card span{display:block;font-size:12px;color:#617787;line-height:1.45}
+@media(max-width:800px){.hero-side{max-width:520px;margin:auto;width:100%}.hero-side .visual{min-height:360px}.profile-card{max-width:380px}}
