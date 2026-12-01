@@ -50,3 +50,22 @@
 @media(max-width:480px){
   .hero-side .profile-card img{width:104px !important;flex-basis:104px}
 }
+
+/* Final hero portrait rendering */
+.hero-side .profile-card{
+  display:flex !important;
+  align-items:center !important;
+  gap:16px !important;
+  padding:14px 16px !important;
+  background:#fff !important;
+}
+.hero-side .profile-card img{
+  display:block !important;
+  width:110px !important;
+  height:110px !important;
+  flex:0 0 110px !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  background:#fff !important;
+  border-radius:14px !important;
+}
