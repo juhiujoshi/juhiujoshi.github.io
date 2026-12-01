@@ -125,3 +125,26 @@
     max-height:360px !important;
   }
 }
+
+/* Final compact desktop hero sizing */
+@media(min-width:801px){
+  .logo .monogram{
+    width:34px !important;
+    height:34px !important;
+    min-width:34px !important;
+    min-height:34px !important;
+    flex:0 0 34px !important;
+    border-radius:10px !important;
+  }
+  .logo .monogram img{
+    width:34px !important;
+    height:34px !important;
+    max-width:34px !important;
+    max-height:34px !important;
+  }
+  .hero-side .visual{
+    height:360px !important;
+    max-height:360px !important;
+    min-height:360px !important;
+  }
+}
